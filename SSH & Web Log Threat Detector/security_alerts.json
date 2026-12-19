@@ -1,0 +1,122 @@
+[
+    {
+        "timestamp": "2026-12-13T17:32:04.524796",
+        "severity": "HIGH",
+        "attack_type": "SSH Brute-Force Attack",
+        "source_ip": "45.33.32.156",
+        "location": "Unknown Location",
+        "details": "4 failed login attempts"
+    },
+    {
+        "timestamp": "2026-12-13T17:32:04.530012",
+        "severity": "HIGH",
+        "attack_type": "Web Application Attack",
+        "source_ip": "185.220.101.4",
+        "location": "Unknown Location",
+        "details": "Malicious payload detected: OR '1'='1"
+    },
+    {
+        "timestamp": "2026-12-13T17:32:04.542748",
+        "severity": "HIGH",
+        "attack_type": "Web Application Attack",
+        "source_ip": "91.240.118.172",
+        "location": "Unknown Location",
+        "details": "Malicious payload detected: ../../"
+    },
+    {
+        "timestamp": "2026-12-13T17:38:23.406497",
+        "severity": "HIGH",
+        "attack_type": "SSH Brute-Force Attack",
+        "source_ip": "45.33.32.156",
+        "location": "Unknown Location",
+        "details": "4 failed login attempts"
+    },
+    {
+        "timestamp": "2026-12-13T17:38:23.421186",
+        "severity": "HIGH",
+        "attack_type": "Web Application Attack",
+        "source_ip": "185.220.101.4",
+        "location": "Unknown Location",
+        "details": "Malicious payload detected: OR '1'='1"
+    },
+    {
+        "timestamp": "2026-12-13T17:38:23.433836",
+        "severity": "HIGH",
+        "attack_type": "Web Application Attack",
+        "source_ip": "91.240.118.172",
+        "location": "Unknown Location",
+        "details": "Malicious payload detected: ../../"
+    },
+    {
+        "timestamp": "2026-12-13T17:44:52.765336",
+        "severity": "HIGH",
+        "attack_type": "SSH Brute-Force Attack",
+        "source_ip": "45.33.32.156",
+        "location": "Unknown Location",
+        "details": "4 failed login attempts"
+    },
+    {
+        "timestamp": "2026-12-13T17:44:52.778811",
+        "severity": "HIGH",
+        "attack_type": "Web Application Attack",
+        "source_ip": "185.220.101.4",
+        "location": "Unknown Location",
+        "details": "Malicious payload detected: OR '1'='1"
+    },
+    {
+        "timestamp": "2026-12-13T17:44:52.791733",
+        "severity": "HIGH",
+        "attack_type": "Web Application Attack",
+        "source_ip": "91.240.118.172",
+        "location": "Unknown Location",
+        "details": "Malicious payload detected: ../../"
+    },
+    {
+        "timestamp": "2026-12-13T17:48:18.242352",
+        "severity": "HIGH",
+        "attack_type": "SSH Brute-Force Attack",
+        "source_ip": "45.33.32.156",
+        "location": "San Francisco, United States (Akamai Technologies, Inc.)",
+        "details": "4 failed login attempts"
+    },
+    {
+        "timestamp": "2026-12-13T17:48:19.011481",
+        "severity": "HIGH",
+        "attack_type": "Web Application Attack",
+        "source_ip": "185.220.101.4",
+        "location": "Hennigsdorf, Germany (Stiftung Erneuerbare Freiheit)",
+        "details": "Malicious payload detected: OR '1'='1"
+    },
+    {
+        "timestamp": "2026-12-13T17:48:19.808965",
+        "severity": "HIGH",
+        "attack_type": "Web Application Attack",
+        "source_ip": "91.240.118.172",
+        "location": "Hong Kong, Hong Kong (UFO TECHNOLOGIES LIMITED)",
+        "details": "Malicious payload detected: ../../"
+    },
+    {
+        "timestamp": "2026-12-13T17:53:05.379970",
+        "severity": "HIGH",
+        "attack_type": "SSH Brute-Force Attack",
+        "source_ip": "45.33.32.156",
+        "location": "San Francisco, United States (Akamai Technologies, Inc.)",
+        "details": "4 failed login attempts"
+    },
+    {
+        "timestamp": "2026-12-13T17:53:06.168026",
+        "severity": "HIGH",
+        "attack_type": "Web Application Attack",
+        "source_ip": "185.220.101.4",
+        "location": "Hennigsdorf, Germany (Stiftung Erneuerbare Freiheit)",
+        "details": "Malicious payload detected: OR '1'='1"
+    },
+    {
+        "timestamp": "2026-12-13T17:53:07.176964",
+        "severity": "HIGH",
+        "attack_type": "Web Application Attack",
+        "source_ip": "91.240.118.172",
+        "location": "Hong Kong, Hong Kong (UFO TECHNOLOGIES LIMITED)",
+        "details": "Malicious payload detected: ../../"
+    }
+]
